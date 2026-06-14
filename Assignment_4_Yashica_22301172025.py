@@ -61,3 +61,16 @@ new_user = pd.DataFrame([{
 }])
 
 print("Predicted spend:", lr.predict(new_user)[0])
+
+'''
+BUSSINESS REFLECTIVE QUESTIONS
+1.The factors that appear to influence subscription renewal the most are watch hours per week, subscription type, devices used, and ad clicks. Users who watch more content, use more devices, and belong to higher subscription plans are generally more likely to renew.
+
+2.Subscription renewal is a classification problem because the output has only two categories: Yes or No. The model has to predict a discrete label, not a numeric value.
+
+3.Monthly spending is a regression problem because the output is a continuous numerical value in rupees. The model predicts an amount, not a class.
+
+4.The better algorithm for renewal prediction is the one with higher accuracy on the test data. In most cases, the Decision Tree performs better than KNN on this type of categorical business dataset, but you should mention the model that gave higher accuracy in your output.
+
+5.The platform can use these predictions to improve customer retention by identifying users who are likely to cancel and targeting them with offers, reminders, discounts, or personalized recommendations. It can also focus on high-value users by giving them better plans and engagement incentives.
+'''
